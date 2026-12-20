@@ -235,7 +235,7 @@ Make sure you have the following installed:
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/abhishekyadav77/devverse.git
+git clone https://github.com/aamoddwivedi/devverse.git
 cd devverse
 ```
 
