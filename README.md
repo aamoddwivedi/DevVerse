@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/abhishekyadav77/devverse">
+  <a href="https://github.com/aamoddwivedi/devverse">
     <img src="https://img.shields.io/badge/MERN-Stack-3DDC84?style=for-the-badge&logo=mongodb&logoColor=white" alt="MERN Stack" />
   </a>
   <img src="https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
