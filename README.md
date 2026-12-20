@@ -28,6 +28,8 @@
 
 ## 🌐 About DevVerse
 
+> Developed by **Amod Kumar Dwivedi**, originally co-built with [Abhishek Kumar Yadav](https://github.com/abhishekyadav77). Both developers worked across the frontend, backend, database, and deployment.
+
 **DevVerse** is a developer-focused blogging and community platform built with the **MERN stack**.
 
 The idea behind DevVerse is simple:
@@ -636,6 +638,12 @@ My interests include:
 
 ---
 
+# 🙏 Acknowledgements
+
+Special thanks to [Abhishek Kumar Yadav](https://github.com/abhishekyadav77), who co-built the original version of DevVerse with me.
+
+---
+
 # ⭐ Support
 
 If you find DevVerse interesting, consider giving the repository a ⭐ on GitHub.
@@ -650,6 +658,6 @@ Your support helps motivate further development and improvements.
 
 ### Learn · Build · Share · Connect
 
-Built with ❤️ by **Amod Kumar Dwivedi**
+Built with ❤️ by **Amod Kumar Dwivedi**, with contributions from **Abhishek Kumar Yadav**
 
 </div>
