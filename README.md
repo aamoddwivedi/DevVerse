@@ -622,15 +622,15 @@ My interests include:
 # 🔗 Connect With Me
 
 <p>
-  <a href="https://github.com/abhishekyadav77">
+  <a href="https://github.com/aamoddwivedi">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 
-  <a href="https://www.linkedin.com/in/abhishekyadav77a/">
+  <a href="https://www.linkedin.com/in/aamoddwivedi/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 
-  <a href="https://leetcode.com/u/abhishekyadav77/">
+  <a href="https://leetcode.com/u/aamoddwivedi/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
 </p>
