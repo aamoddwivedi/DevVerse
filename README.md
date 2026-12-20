@@ -650,6 +650,6 @@ Your support helps motivate further development and improvements.
 
 ### Learn · Build · Share · Connect
 
-Built with ❤️ by **Abhishek Kumar Yadav**
+Built with ❤️ by **Amod Kumar Dwivedi**
 
 </div>
